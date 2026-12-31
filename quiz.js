@@ -1,4 +1,4 @@
-/* 多题问卷：点选、左右滑动、一次提交。用法见 README.md。改动后发新版本号，不要改旧版本。 */
+/* 多题问卷：点选、左右滑动、一次提交。用法见 README.md。引用时写死提交编号。 */
 (function(){
 var Q=window.QZ,root=document.getElementById("qz");if(!Q||!root)return;
 var L="ABCD",n=Q.length,i=0,ans=Q.map(function(q){return q[2]||0}),notes=Q.map(function(){return ""});

@@ -7,7 +7,7 @@
 ```html
 <div id="qz">问卷没显示，请按「1A 2B」打字回答。</div>
 <script>var QZ=[["题目",["选项一","选项二"],0]]</script>
-<script src="https://cdn.jsdelivr.net/gh/jinshuai20105-del/quiz-card@1.0.0/quiz.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/jinshuai20105-del/quiz-card@提交编号/quiz.js"></script>
 ```
 
 - `QZ` 每一项是 `[题目, [选项，2 到 4 个], 推荐项序号（从 0 起）]`。没动过的题按推荐项算。
@@ -18,4 +18,4 @@
 
 ## 改版
 
-不改已发布的版本。改完打新的版本标签，引用处换成新版本号。
+引用处写死完整的提交编号，内容就不会变。改完提交后，把引用处换成新的提交编号。
