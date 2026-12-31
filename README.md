@@ -5,12 +5,13 @@
 ## 用法
 
 ```html
-<div id=qz>没显示就回「没显示」</div><script>Q=[["题目",["选项一","选项二"],0]]</script><script src=https://cdn.jsdelivr.net/gh/jinshuai20105-del/quiz-card@提交编号/quiz.js></script>
+<div id=qz>没显示就回「没显示」</div><script>Q=[["题目",["选项一","选项二"],0]];U="https://cdn.jsdelivr.net/gh/jinshuai20105-del/quiz-card@提交编号/quiz.js",S=document.createElement("script");fetch(U).then(r=>r.text()).then(t=>S.text=t,_=>S.src=U).then(_=>qz.after(S))</script>
 ```
 
 - `Q` 每一项是 `[题目, [选项，2 到 4 个], 推荐项序号（从 0 起）]`。
-- 没动过的题按推荐项算，答案里写「（没动过）」；选项里有「开工、合并、发布、删」这类字的题不预选，要亲手点。
-- 答案每题一行，例如 `1A 选项一｜补充：我的看法`。
+- 选项里有「开工、合并、发布、删」这类字的题不预选，要亲手点。
+- 答案只有一行，例如 `问卷答案：1a 2B｜补充：我的看法 3A「合并」`。小写字母是没动过、按推荐项算的；要亲手点的题带选项原字。
+- 手机应用里直接写 `<script src=...>` 试过不显示，所以先取回内容再放进页面。
 - 题数超过 100、选项不是 2 到 4 个、推荐序号不对时，不出题，只显示「题目格式不对」。
 - 提交时把答案填进聊天输入框，再按一次回车发出；填不进时改为让人复制。
 
